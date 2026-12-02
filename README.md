@@ -6,7 +6,7 @@
 
 **Integrantes:** Katherine Megumi Flores Tito; Cristian Alexis Loza Torres; Roger Golber Mamani Panca
 
-**Repositorio:** https://github.com/lozatorrescristianalexis-debug/actividad05-linkage-pca-nmf
+**Repositorio:** https://github.com/lozatorrescristianalexis-debug/actividad05-linkage-pca-nmf-Flores-Tito-Loza-Torres-Mamani-Panca-
 
 ## Casos y resultados
 
